@@ -1,0 +1,102 @@
+#
+# Guild Bank Manager - AzerothCore Playerbots
+#
+
+[worldserver]
+
+# Main switch
+AiPlayerbot.GuildBank.Enabled = 0
+
+# Exchange timing
+AiPlayerbot.GuildBank.MinInterval = 3600
+AiPlayerbot.GuildBank.MaxInterval = 7200
+AiPlayerbot.GuildBank.Chance = 50
+
+# Independent deposit and withdrawal controls
+AiPlayerbot.GuildBank.Deposit.Enabled = 1
+AiPlayerbot.GuildBank.Withdraw.Enabled = 1
+AiPlayerbot.GuildBank.Deposit.Tabs = 0,1
+AiPlayerbot.GuildBank.Withdraw.Tabs = 0,1
+
+# Legacy default tab
+AiPlayerbot.GuildBank.Tab = 0
+
+# General item filters
+AiPlayerbot.GuildBank.MinQuality = 2
+AiPlayerbot.GuildBank.MaxQuality = 4
+AiPlayerbot.GuildBank.TradeGoods = 1
+AiPlayerbot.GuildBank.ArmorWeapons = 1
+
+# Per-tab rules
+# ItemClasses, Subclasses, Qualities, IncludeEntries and ExcludeEntries
+# accept comma-separated numeric values.
+# PreferredTab = -1 means no preferred destination tab.
+
+# Tab 0
+AiPlayerbot.GuildBank.Tab.0.PreferredTab = -1
+AiPlayerbot.GuildBank.Tab.0.ItemClasses =
+AiPlayerbot.GuildBank.Tab.0.Subclasses =
+AiPlayerbot.GuildBank.Tab.0.Qualities =
+AiPlayerbot.GuildBank.Tab.0.IncludeEntries =
+AiPlayerbot.GuildBank.Tab.0.ExcludeEntries =
+
+# Tab 1
+AiPlayerbot.GuildBank.Tab.1.PreferredTab = -1
+AiPlayerbot.GuildBank.Tab.1.ItemClasses =
+AiPlayerbot.GuildBank.Tab.1.Subclasses =
+AiPlayerbot.GuildBank.Tab.1.Qualities =
+AiPlayerbot.GuildBank.Tab.1.IncludeEntries =
+AiPlayerbot.GuildBank.Tab.1.ExcludeEntries =
+
+# Tab 2
+AiPlayerbot.GuildBank.Tab.2.PreferredTab = -1
+AiPlayerbot.GuildBank.Tab.2.ItemClasses =
+AiPlayerbot.GuildBank.Tab.2.Subclasses =
+AiPlayerbot.GuildBank.Tab.2.Qualities =
+AiPlayerbot.GuildBank.Tab.2.IncludeEntries =
+AiPlayerbot.GuildBank.Tab.2.ExcludeEntries =
+
+# Tab 3
+AiPlayerbot.GuildBank.Tab.3.PreferredTab = -1
+AiPlayerbot.GuildBank.Tab.3.ItemClasses =
+AiPlayerbot.GuildBank.Tab.3.Subclasses =
+AiPlayerbot.GuildBank.Tab.3.Qualities =
+AiPlayerbot.GuildBank.Tab.3.IncludeEntries =
+AiPlayerbot.GuildBank.Tab.3.ExcludeEntries =
+
+# Tab 4
+AiPlayerbot.GuildBank.Tab.4.PreferredTab = -1
+AiPlayerbot.GuildBank.Tab.4.ItemClasses =
+AiPlayerbot.GuildBank.Tab.4.Subclasses =
+AiPlayerbot.GuildBank.Tab.4.Qualities =
+AiPlayerbot.GuildBank.Tab.4.IncludeEntries =
+AiPlayerbot.GuildBank.Tab.4.ExcludeEntries =
+
+# Tab 5
+AiPlayerbot.GuildBank.Tab.5.PreferredTab = -1
+AiPlayerbot.GuildBank.Tab.5.ItemClasses =
+AiPlayerbot.GuildBank.Tab.5.Subclasses =
+AiPlayerbot.GuildBank.Tab.5.Qualities =
+AiPlayerbot.GuildBank.Tab.5.IncludeEntries =
+AiPlayerbot.GuildBank.Tab.5.ExcludeEntries =
+
+# Exchange behavior
+AiPlayerbot.GuildBank.PreferEmptyChance = 50
+AiPlayerbot.GuildBank.ChatChance = 30
+AiPlayerbot.GuildBank.AltBots = 0
+AiPlayerbot.GuildBank.SmartGive = 0
+AiPlayerbot.GuildBank.SmartTakeChance = 0
+AiPlayerbot.GuildBank.EquipAfterTake = 0
+
+# Ledger and guild chat features
+AiPlayerbot.GuildBank.Ledger = 0
+AiPlayerbot.GuildBank.NeedRequests = 0
+AiPlayerbot.GuildBank.NeedDelayMin = 60
+AiPlayerbot.GuildBank.NeedDelayMax = 600
+AiPlayerbot.GuildBank.NeedUsable = 1
+AiPlayerbot.GuildBank.WantChance = 0
+
+# Guild services
+AiPlayerbot.GuildBank.GoldSharePct = 0
+AiPlayerbot.GuildBank.GuildRepair = 0
+AiPlayerbot.GuildBank.CleanupGreys = 0
