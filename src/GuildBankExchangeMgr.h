@@ -116,6 +116,7 @@ private:
     GuildBankExchangeMgr() = default;
 
     bool IsEligible(Player* bot, Item* item) const;
+    std::vector<uint8> GetPlayerTabs(Player* bot, bool deposit) const;
     bool IsEligibleForTab(Player* bot, Item* item, uint8 tab) const;
     int32 GetPreferredTab(Player* bot, Item* item) const;
     GuildBankTabRule const* GetTabRule(uint8 tab) const;
