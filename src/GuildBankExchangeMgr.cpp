@@ -44,23 +44,23 @@ namespace
     bool IsGuildBankEnabledFor(Player* bot)
     {
         return bot &&
-            (!bot->IsPlayerSettingEnabled(GUILD_BANK_SETTING, 5) ||
-             bot->IsPlayerSettingEnabled(GUILD_BANK_SETTING, 0));
+            (!bot->GetPlayerSetting(GUILD_BANK_SETTING, 5).IsEnabled() ||
+             bot->GetPlayerSetting(GUILD_BANK_SETTING, 0).IsEnabled());
     }
 
     bool IsGuildBankDepositEnabledFor(Player* bot, bool globalEnabled)
     {
         return bot && IsGuildBankEnabledFor(bot) &&
-            (bot->IsPlayerSettingEnabled(GUILD_BANK_SETTING, 3)
-                ? bot->IsPlayerSettingEnabled(GUILD_BANK_SETTING, 1)
+            (bot->GetPlayerSetting(GUILD_BANK_SETTING, 3).IsEnabled()
+                ? bot->GetPlayerSetting(GUILD_BANK_SETTING, 1).IsEnabled()
                 : globalEnabled);
     }
 
     bool IsGuildBankWithdrawEnabledFor(Player* bot, bool globalEnabled)
     {
         return bot && IsGuildBankEnabledFor(bot) &&
-            (bot->IsPlayerSettingEnabled(GUILD_BANK_SETTING, 4)
-                ? bot->IsPlayerSettingEnabled(GUILD_BANK_SETTING, 2)
+            (bot->GetPlayerSetting(GUILD_BANK_SETTING, 4).IsEnabled()
+                ? bot->GetPlayerSetting(GUILD_BANK_SETTING, 2).IsEnabled()
                 : globalEnabled);
     }
 }
@@ -73,11 +73,11 @@ std::vector<uint8> GuildBankExchangeMgr::GetPlayerTabs(Player* bot, bool deposit
     uint32 overrideIndex = deposit ? 6 : 7;
     uint32 firstIndex = deposit ? 10 : 18;
 
-    if (!bot->IsPlayerSettingEnabled("mod_playerbots_guild_bank_exchange", overrideIndex))
+    if (!bot->GetPlayerSetting("mod_playerbots_guild_bank_exchange", overrideIndex).IsEnabled())
         return deposit ? config.depositTabs : config.withdrawTabs;
 
     for (uint8 tab = 0; tab < GUILD_BANK_MAX_TABS; ++tab)
-        if (bot->IsPlayerSettingEnabled("mod_playerbots_guild_bank_exchange", firstIndex + tab))
+        if (bot->GetPlayerSetting("mod_playerbots_guild_bank_exchange", firstIndex + tab).IsEnabled())
             tabs.push_back(tab);
 
     return tabs;
